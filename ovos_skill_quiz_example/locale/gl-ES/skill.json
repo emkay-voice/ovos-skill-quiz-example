@@ -1,6 +1,10 @@
 {
   "skill_id": "ovos-skill-quiz-example.emkay-voice",
   "source": "https://github.com/emkay-voice/ovos-skill-quiz-example",
+  "package_name": "ovos-skill-quiz-example",
+  "pip_spec": "ovos-skill-quiz-example",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
   "name": "Concurso",
   "description": "Un pequeno concurso: faiche preguntas e leva a conta dos teus puntos.",
   "examples": [
