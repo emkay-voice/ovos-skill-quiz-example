@@ -1,4 +1,4 @@
-# A quiz skill
+# <img src='icon.png' card_color='#22a7f0' width='50' height='50' style='vertical-align:bottom'/> A quiz skill
 
 The skill asks, you answer: say **"quiz me"**, and it asks three
 questions, listens for your answer after each one, tells you whether you were
@@ -79,3 +79,7 @@ store's nightly test does the rest – <https://dev.emkay.ai/#store>.
 
 More on writing skills:
 [the OpenVoiceOS technical manual](https://openvoiceos.github.io/ovos-technical-manual/).
+
+## License
+
+Apache-2.0
